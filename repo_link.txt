@@ -1,1 +1,1 @@
-https://github.com/IT23828070/test_automation_ui.git
+https://github.com/sinthuskd/TEST_Auto_UI
