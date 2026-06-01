@@ -1,0 +1,17 @@
+{
+  "name": "test_automation_ui",
+  "version": "1.0.0",
+  "description": "Playwright UI automation for verifying image preview on pixelssuite.com",
+  "main": "image_preview_test.py",
+  "scripts": {
+    "test": "npx playwright test tests/convert_png_preview.spec.js --project=chromium"
+  },
+  "keywords": ["playwright", "automation", "ui-testing"],
+  "author": "IT23828070",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0"
+  }
+}
